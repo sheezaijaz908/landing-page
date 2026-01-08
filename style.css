@@ -816,6 +816,9 @@ body{
 @media (max-width: 480px) {
   .icon-box {
     font-size: 45px;
+    margin-left: -150px;
+    margin-top: 0px;
+    margin-bottom: -65px;
   }
 
   .page-header h1 {
